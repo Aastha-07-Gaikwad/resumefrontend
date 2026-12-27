@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.containerbx {
+    display: flex;
+    width: 100%;
+    ;
+}
+
+.sidebar {
+    width: 230px;
+    background-color: rgb(3, 151, 196);
+    padding: 10px;
+    height: 100vh;
+}
+
+.main {
+    flex: 1;
+    background-color: beige;
+
+
+}
+
+.top {
+    background-color: rgb(119, 128, 136);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding-top: 30px;
+}
+
+.sidebar ul li {
+    padding: 10px;
+    border-bottom: solid 1px rebeccapurple;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+    color: yellow;
+}
+
+.container h1 {
+    text-align: center;
+    padding-top: 20px;
+    color: black;
+}
+
+.form {
+    background-color: rgba(128, 128, 128, 0.928);
+    width: 50%;
+    margin: auto auto;
+    padding: 30px;
+    border-radius: 5px;
+    color: white;
+}
+
+label {
+    display: block;
+}
+
+input[type=text],
+input[type=number],
+textarea {
+    width: 100%;
+    padding: 7px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+}
+
+table {
+    margin: auto auto;
+}
+
+tr:nth-child(odd) {
+    background-color: cyan;
+}
+
+tr:nth-child(even) {
+    background-color: yellow;
+}
+
+td,
+th {
+    padding: 10px;
+}
